@@ -1,0 +1,247 @@
+body {
+    background-color: #000000 !important;
+    margin: 0;
+    padding: 0;
+    font-family: inter;
+}
+
+header {
+    height: 92px;
+}
+
+#logo {
+    height: 75px !important;
+    cursor: pointer;
+}
+
+nav {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-around;
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+.links > ul, .links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ul-1 {
+    margin: 0;
+}
+
+.links > ul > li {
+    color: rgb(255, 255, 255);
+    padding: 12px 16.5px 12px 16.5px;
+    font-size: 14px;
+    font-weight: 400;
+    list-style-type: none;
+    cursor: pointer;
+}
+
+.btn-1 {
+    color: rgb(255, 255, 255);
+    padding: 12px 16.5px 12px 16.5px;
+    font-size: 14px;
+    font-weight: 400;
+    background: transparent;
+    margin: 0px 12px 0px 0px;
+    border-radius: 35px;
+    border: 1px solid #fff;
+    cursor: pointer;
+}
+
+.btn-2 {
+    color: #ffffff;
+    padding: 12px 13.5px 12px 13.5px;
+    font-size: 14px;
+    font-weight: 400;
+    background-color: #ed1c24;
+    border-radius: 35px;
+    border: 1px solid #ed1c24;
+    cursor: pointer;
+}
+
+.second-sec {
+    max-width: 80%;
+    margin: 0 auto;
+    background-color: black;
+    padding: 0px 15px 0px 15px;
+    padding-top: 70px;
+    position: relative;
+    overflow: hidden;
+    padding-bottom: 70px;
+}
+
+.container-1 > :nth-child(1) > h2 {
+    font-family: 'Apercu';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 50px;
+    text-align: center;
+    color: #FFFFFF;
+    margin-bottom: 8px;
+}
+
+.container-1 > :nth-child(1) > h2 > img {
+    height: 62px;
+}
+
+.container-1 > :nth-child(1) > p {
+    text-align: center;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    letter-spacing: 0.03em;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 40px;
+}
+
+.ul-2 > li > button {
+    display: block;
+    width: 174px;
+    height: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50px;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 50px;
+    color: #FFFFFF;
+    margin: auto;
+    margin-top: 24px;
+    background: transparent;
+}
+
+.ul-2 {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.ul-2 > li {
+    width: 250px !important;
+}
+
+.ul-2 > li > img {
+    width: 250px;
+    height: 140px;
+}
+
+#special {
+    max-width: 100%;
+}
+
+.container-2 > :nth-child(1) > h2 > img {
+    height: 62px;
+}
+
+.third-sec {
+    max-width: 80%;
+    margin: 0 auto;
+    background-color: black;
+    padding: 70px 15px;
+    position: relative;
+    overflow: hidden;
+}
+
+.container-2 {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.container-2 > :nth-child(1) > h2 {
+    text-align: center;
+    margin-bottom: 8px;
+    font-family: 'butler';
+    font-style: normal;
+    font-size: 48px;
+    line-height: 60px;
+    color: #FFFFFF;
+    margin-bottom: 8px;
+}
+
+.container-2 > :nth-child(1) > p {
+    font-family: 'apercu';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    letter-spacing: 0.03em;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 48px;
+}
+
+.list-2 {
+    display: flex;
+    flex: 0 0 auto;
+    margin: 40px 0px;
+}
+
+.list-2 > div {
+    width: 50%;
+
+}
+
+.list-2 > :nth-child(1), .list-sec-child {
+    text-align: left;
+}
+
+.list-2 > :nth-child(1) > small, .list-sec-child > small {
+    font-family: 'apercu';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0.48em;
+    text-transform: uppercase;
+    color: #ED1C24;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.salt-n-pepper {
+    height: 38px;
+}
+
+.dir-btn {
+    width: 174px;
+    height: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 21px;
+    color: #FFFFFF;
+    padding: 15px 0px;
+    margin-top: 40px;
+    background: transparent;
+}
+
+.list-2-h3 {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 38px;
+    color: #FFFFFF;
+    margin-bottom: 24px;
+}
+
+.list-2 > :nth-child(1) > p, .list-sec-child > p {
+    font-family: 'Apercu';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    letter-spacing: 0.03em;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 10px;
+}
